@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" fill="none">
+  <!-- Emblem -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#000000" stroke="#6366F1" stroke-opacity="0.4" stroke-width="1.5" />
+  <path d="M16 18L29.5 47H23.5L10 18H16Z" fill="#FFFFFF" />
+  <path d="M32 47L45.5 18H39.5L29.5 40.5L32 47Z" fill="#6366F1" />
+  <path d="M48 18L34.5 47H39.5L54 18H48Z" fill="#818CF8" fill-opacity="0.85" />
+  <!-- Wordmark -->
+  <text x="78" y="40" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="700" letter-spacing="4">VYNTRIO</text>
+  <text x="80" y="54" fill="#A1A1AA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" letter-spacing="5">DESIGN STUDIO</text>
+</svg>

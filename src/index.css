@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-editorial: "Cormorant Garamond", Georgia, serif;
+  --font-athletic: "Oswald", "Plus Jakarta Sans", ui-sans-serif, sans-serif;
+
+  --color-obsidian: #000000;
+  --color-surface: #0A0A0D;
+  --color-surface-elevated: #111116;
+  --color-pure: #FFFFFF;
+  --color-muted: #8E8E93;
+  --color-indigo-glow: #6366F1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #000000;
+    color: #FFFFFF;
+    scroll-behavior: auto;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #000000;
+    color: #FFFFFF;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #818CF8;
+    outline-offset: 3px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature Dialedweb subtle silver-to-white heading tone */
+.heading-silver-fade {
+  background: linear-gradient(180deg, #FFFFFF 30%, rgba(255, 255, 255, 0.45) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Dark bento card surface with subtle top sheen */
+.studio-card {
+  background: linear-gradient(180deg, rgba(20, 20, 25, 0.85) 0%, rgba(10, 10, 13, 0.96) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.085);
+}
+
+.studio-card-hover {
+  transition: border-color 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.studio-card-hover:hover {
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+/* Animated SVG stroke flow for Brand/Web/Motion/Marketing circuit */
+@keyframes circuit-dash {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+.circuit-flow {
+  stroke-dasharray: 6 6;
+  animation: circuit-dash 2.2s linear infinite;
+}
+
+@keyframes vyntrio-marquee {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: vyntrio-marquee 32s linear infinite;
+  will-change: transform;
+}
+
+/* Clip mask utilities */
+.clip-line-wrap {
+  overflow: hidden;
+  display: block;
+}
+
+.clip-line-inner {
+  display: block;
+  will-change: transform, opacity;
+}
+
+/* Subtle editorial link underline */
+.editorial-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.editorial-link:hover::after,
+.editorial-link[data-active="true"]::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .circuit-flow {
+    animation: none;
+  }
+}
