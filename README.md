@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vyntrio Design
 
 > Creative web, motion, and digital experience studio crafting interactive 3D platforms and high-craft web applications for ambitious brands in India and worldwide.
@@ -73,3 +74,7 @@ vyntrio-design/
 ├── index.html
 └── package.json
 ```
+=======
+# vyntriodesgin
+Creative web, motion, and digital experience studio crafting interactive 3D platforms and high-craft web applications with React, Three.js, GSAP, and Tailwind CSS.
+>>>>>>> f3ade4cc88bb4114b019844645a8b41dd83ef2f0
